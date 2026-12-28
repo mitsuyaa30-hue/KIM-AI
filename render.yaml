@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: kim-ai-online
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: OPENAI_API_KEY
+        sync: false
+      - key: OPENAI_MODEL
+        value: gpt-6.3-astra
+      - key: ENABLE_WEB_SEARCH
+        value: "true"

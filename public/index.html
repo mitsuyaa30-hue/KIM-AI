@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090d20"><title>KIM AI</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+<aside class="sidebar" id="sidebar">
+ <div class="brand"><div class="logo">✦</div><div><b>KIM AI</b><small>INTELLIGENCE STUDIO</small></div></div>
+ <button class="new" id="newChat">＋ <span>Chat baru</span></button>
+ <div class="label">WORKSPACE</div>
+ <button class="nav active" data-tab="chat">◈ <span>AI Chat</span></button>
+ <button class="nav" data-tab="studio">✧ <span>Animation Studio</span></button>
+ <div class="sidefoot"><i></i><span id="status">Memeriksa server...</span></div>
+</aside>
+<main>
+<header class="top"><button id="menu" class="menu">☰</button><div>Workspace <span>/</span> <b id="page">AI Chat</b></div><div class="pill">✦ ONLINE AI</div></header>
+<section class="view active" id="chatView"><div class="chat">
+ <div class="welcome" id="welcome"><div class="orb">✦</div><small>YOUR CREATIVE AI COMPANION</small><h1>Halo, saya <em>KIM AI.</em><br>Apa yang ingin kamu ketahui?</h1><p>Tanyakan apa saja, eksplorasi ide, belajar, menulis, dan coding bersama KIM.</p>
+ <div class="suggestions"><button data-prompt="Buatkan konsep game RPG fantasi yang unik">🎮 Konsep game RPG</button><button data-prompt="Jelaskan cara kerja AI dengan sederhana">✧ Belajar AI</button><button data-prompt="Buat cerita petualangan yang seru">📖 Cerita petualangan</button></div></div>
+ <div class="messages" id="messages"></div>
+ <form class="composer" id="chatForm"><textarea id="chatInput" rows="1" maxlength="6000" placeholder="Kirim pesan ke KIM AI..."></textarea><div class="composerfoot"><span>AI dapat membuat kesalahan. Periksa informasi penting.</span><button id="send" type="submit">↑</button></div></form>
+</div></section>
+<section class="view" id="studioView"><div class="studio">
+ <div class="heading"><small>TEXT TO MOTION</small><h1>Animation <em>Studio</em></h1><p>Ubah ide teks menjadi adegan animasi bergerak.</p></div>
+ <div class="grid"><div class="panel"><label>DESKRIPSI ANIMASI</label><textarea id="prompt" maxlength="1200" placeholder="Contoh: seekor naga bercahaya terbang di atas kerajaan fantasi..."></textarea>
+ <div class="examples"><button data-example="Planet bercahaya dengan bintang yang mengorbit di luar angkasa">🪐 Space</button><button data-example="Kota cyberpunk futuristik dengan lampu neon dan hujan">🌃 Cyberpunk</button><button data-example="Pulau fantasi melayang di atas awan dengan naga kecil">🐉 Fantasy</button></div>
+ <button class="generate" id="generate">✧ Generate Animation <b>→</b></button><p class="note">Membuat animasi web langsung di browser, bukan video MP4.</p></div>
+ <div class="panel"><div class="previewhead"><span>● LIVE PREVIEW</span><button id="replay">↻ Replay</button></div><div class="stage" id="stage"><div class="placeholder">✧<b>Studio siap berkarya</b><span>Preview animasi akan muncul di sini.</span></div></div><div class="sceneinfo"><b id="sceneTitle">Belum ada scene</b><span id="sceneDesc">Masukkan deskripsi untuk memulai.</span></div></div></div>
+</div></section>
+</main></div><div class="toast" id="toast"></div><script src="app.js"></script>
+</body></html>
